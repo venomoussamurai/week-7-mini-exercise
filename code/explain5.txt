@@ -1,0 +1,14 @@
+level1 is called 
+
+6 logged immediately, level2 entered WITHOUT await
+
+4 logged immediately, level3 entered, rest of level2 is a microtask
+
+1 logged immediately, promise constructor is entered, 2 is logged 
+immediately and promise is resolved, rest of level3 is a microtask
+
+7 is logged, now we unpack the microtask queue
+
+level3 is resumed, 3 is logged, return from level3 
+
+level2 resumed, 5 is logged, return from level2
