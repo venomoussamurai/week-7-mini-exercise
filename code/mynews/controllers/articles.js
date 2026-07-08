@@ -1,5 +1,7 @@
+
+
 const getArticle = (req, res) => {
-    res.send("Hello world")
+    res.render('articles.ejs', {})
 }
 
 module.exports =  { getArticle }
