@@ -1,0 +1,9 @@
+4 is logged immediately
+
+demo is called and prints 1 immediately, then adds the resolution
+of the promises to the microtask queue
+
+5 logged immediately
+
+the two resolved promises are popped from the microtask queue and 
+performed in order "2 3", hence "4 1 5 2 3"
