@@ -1,0 +1,13 @@
+console.log(1) added to task queue after 0 second timeout
+
+promise resolves immediately and log 2 is added to microtask
+queue
+
+log 3 is added to task queue after 0 second timeout
+
+promise resolves immediately and log 4 is added to microtask
+queue
+
+micro task queue emptied first printing "2 4"
+task queue emptied printing "1 3"
+hence "2 4 1 3"
