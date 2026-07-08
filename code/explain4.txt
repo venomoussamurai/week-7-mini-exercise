@@ -1,0 +1,14 @@
+level1 is called 
+
+6 logged immediately, level2 entered, rest of level1 is a microtask
+
+4 logged immediately, level3 entered, rest of level2 is a microtask
+
+1 logged immediately, promise constructor is entered, 2 is logged 
+immediately and promise is resolved, rest of level3 is a microtask
+
+level3 is resumed, 3 is logged, return from level3 
+
+level2 resumed, 5 is logged, return from level2
+
+7 is logged, return from level1
