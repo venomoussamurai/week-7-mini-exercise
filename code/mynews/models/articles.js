@@ -21,4 +21,14 @@ const getArticle = (id) => {
 
 const getArticles = () => articles
 
-module.exports = { getArticle, getArticles }
+const addArticle = (title, author, published, content) => {
+    articles.push({
+        id: articles.length + 1,
+        title: title,
+        author: author,
+        published: published,
+        content: content
+    })
+}
+
+module.exports = { getArticle, getArticles, addArticle }

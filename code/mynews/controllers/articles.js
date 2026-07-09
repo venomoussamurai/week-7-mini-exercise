@@ -9,4 +9,10 @@ const getArticles = (req, res) => {
     res.json(articles.getArticles())
 }
 
-module.exports =  { getArticle, getArticles }
+const addArticle = (req, res) => {
+    const { title, author, published, content } = req.body
+    articles.addArticle(title, author, published, content)
+    res.status(201).end()
+}
+
+module.exports =  { getArticle, getArticles, addArticle }
