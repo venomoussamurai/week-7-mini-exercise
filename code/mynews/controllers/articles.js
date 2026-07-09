@@ -2,7 +2,11 @@ const articles = require('../models/articles')
 
 const getArticle = (req, res) => {
     const id = req.params.id;
-    res.render('articles.ejs', {foo : articles.getArticle(id)})
+    res.json(articles.getArticle(id))
 }
 
-module.exports =  { getArticle }
+const getArticles = (req, res) => {
+    res.json(articles.getArticles())
+}
+
+module.exports =  { getArticle, getArticles }

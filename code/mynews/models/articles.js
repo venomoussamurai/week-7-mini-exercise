@@ -19,4 +19,6 @@ const getArticle = (id) => {
     return articles.filter((article) => article.id == id)[0]
 }
 
-module.exports = { getArticle }
+const getArticles = () => articles
+
+module.exports = { getArticle, getArticles }
