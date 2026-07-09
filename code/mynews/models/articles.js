@@ -31,4 +31,19 @@ const addArticle = (title, author, published, content) => {
     })
 }
 
-module.exports = { getArticle, getArticles, addArticle }
+const deleteArticle = (id) => {
+    const index = articles.findIndex(item => item.id == id)
+    articles.splice(index, 1)
+}
+
+const updateArticle = (id, title, author, published, content) => {
+    const article = articles.find(item => item.id == id)
+    if (!article) return null
+    article.title = title
+    article.author = author
+    article.published = published
+    article.content = content
+    return article
+}
+
+module.exports = { getArticle, getArticles, addArticle, deleteArticle, updateArticle }

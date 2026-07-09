@@ -15,4 +15,18 @@ const addArticle = (req, res) => {
     res.status(201).end()
 }
 
-module.exports =  { getArticle, getArticles, addArticle }
+const deleteArticle = (req, res) => {
+    const { id } = req.params
+    articles.deleteArticle(id)
+    res.status(204).end()
+}
+
+const updateArticle = (req, res) => {
+    const { id } = req.params
+    const { title, author, published, content } = req.body
+    const updated = articles.updateArticle(id, title, author, published, content)
+    if (!updated) return res.status(404).end()
+    res.json(updated)
+}
+
+module.exports =  { getArticle, getArticles, addArticle, deleteArticle, updateArticle }
